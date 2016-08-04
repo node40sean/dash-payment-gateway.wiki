@@ -6,22 +6,22 @@
 
     {
         "currency": "USD",
-        "amount": 20.10,
-        "email": "foo@node40.com",
-        "description": "3 Month Subscription"
+        "amount": 100.07,
+        "email": "sean@node40.com",
+        "description": "3 Month Subscription",
+        "callbackUrl": "http://localhost:9001/cb"
     }
 
 ### Response - Success
-
     {
-      "receiver_id": "kR5H7mjkydWPnWDNbpNxTykGOG9e5Hbn",
-      "username": "foo@node40.com",
-      "dash_payment_address": "test-address",
-      "amount_fiat": 20.1,
+      "receiver_id": "1pESOVdm4vVZ2k9IDwV6ULhi9Ye5zdOF",
+      "username": "sean@node40.com",
+      "dash_payment_address": "yQEbCiYpAAszbU1FngfdAcyVA2GaLvYqMa",
+      "amount_fiat": 100.07,
       "type_fiat": "USD",
-      "base_fiat": 9.5,
-      "amount_duffs": "211578947",
-      "description": "3 Month Subscription"
+      "base_fiat": 9.36743944,
+      "amount_duffs": "1068274854",
+      "description": "3 months"
     }
 
 The `receiver_id` is used by the client to match a payments received to a payment request.
