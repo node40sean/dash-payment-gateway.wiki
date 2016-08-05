@@ -12,7 +12,7 @@ Welcome to the dash-payment-gateway wiki!
 * `lokijs` is used as a fast memory cache. No data is persisted across restarts.
 
 ## Software Architecture
-The flow of data throughout the application follows a pretty standard pattern. `Server.js` acts as the single point of enter into the application and as the controller in terms of MVC. Care is taken to place no business logic here.
+The flow of data throughout the application follows a pretty standard pattern. `Server.js` acts as the single point of entrance into the application and as the controller in terms of MVC. Care is taken to place no business logic here.
 
 ### Service Layer
 All business logic is maintained at this layer, in a folder named `service` and in logically named files. Anything the `Server` needs is handled by the relevant service.
