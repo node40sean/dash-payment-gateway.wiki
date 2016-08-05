@@ -38,5 +38,6 @@ Run the following command from a terminal to test this endpoint.
         "currency": "USD",
         "amount": 20.10,
         "email": "foo@node40.com",
-        "description": "3 Month Subscription"
+        "description": "3 Month Subscription",
+        "callbackUrl": "http://localhost:9001/cb"
     }' "http://localhost:9001/createReceiver"
